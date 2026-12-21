@@ -1,0 +1,13 @@
+show: [summary, languages, contributions, weekly]
+
+count:
+  private: true
+  orgs: true
+  retroactive: false
+
+look:
+  style: classic
+  color: github
+  animations: true
+  background: none
+  border: false
